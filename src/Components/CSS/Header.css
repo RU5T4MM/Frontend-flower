@@ -1,0 +1,93 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    height: 70px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.logo{
+    width: 20px;
+}
+.logo img{
+    height: 50px;
+    object-fit: cover;
+}
+.link{
+    width: 80%;
+    display: flex;
+  justify-content: flex-end;
+}
+
+.link ul{
+    display: flex;
+   list-style: none;
+   gap: 50px;
+   margin: 0;
+   padding: 0; 
+}
+.navlink {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.navlink:hover {
+  color: black;
+  background-color: blanchedalmond;
+  border: 1px solid red;
+  transform: scale(1.05);
+  font-weight: 600;
+}
+
+
+/* Remove default list style */
+li {
+  list-style: none;
+}
+
+/* Button styling */
+.btn {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+
+}
+
+/* Link inside button */
+.btn a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  display: inline-block;
+}
+
+/* Hover effect */
+.btn:hover {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Click effect */
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: none;
+}

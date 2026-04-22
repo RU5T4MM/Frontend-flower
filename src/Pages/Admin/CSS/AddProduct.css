@@ -1,0 +1,124 @@
+/* 🔹 Container */
+.btn-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.btn-text h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* 🔹 DataTable Styling */
+.p-datatable {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.p-datatable-thead > tr > th {
+    background-color: #4CAF50 !important;
+    color: #fff !important;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Rows */
+.p-datatable-tbody > tr {
+    transition: 0.3s;
+}
+
+.p-datatable-tbody > tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Cells */
+.p-datatable td {
+    text-align: center;
+    padding: 12px;
+}
+
+/* Image */
+.p-datatable img {
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+/* 🔹 Buttons */
+.p-button {
+    border-radius: 6px !important;
+    padding: 6px 12px !important;
+    font-size: 14px !important;
+}
+
+/* 🔹 Dialog Box */
+.p-dialog {
+    border-radius: 10px !important;
+}
+
+.p-dialog-header {
+    background-color: #4CAF50 !important;
+    color: #fff !important;
+    font-weight: 600;
+}
+
+/* 🔹 Form Styling */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form input:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76,175,80,0.3);
+}
+
+/* Submit Button */
+.form button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.form button:hover {
+    background-color: #45a049;
+}
+
+/* 🔹 Action Buttons Container */
+.action-btns {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 768px) {
+    .btn-text {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .p-datatable {
+        font-size: 12px;
+    }
+}
